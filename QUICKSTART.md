@@ -105,3 +105,4 @@ For issues or questions, check the full documentation in [README.md](README.md).
 ---
 
 **Happy organizing! 🚀**
+
