@@ -1,0 +1,22 @@
+# crawlforme - File Crawler and Organizer
+# 
+# This application uses only Python standard library modules
+# No external dependencies required!
+#
+# Python >= 3.6 required
+#
+# Standard library modules used:
+# - argparse: Command-line argument parsing
+# - os: Operating system interface
+# - sys: System-specific parameters and functions
+# - pathlib: Object-oriented filesystem paths
+# - mimetypes: MIME type detection
+# - json: JSON encoding and decoding
+# - typing: Type hints support
+#
+# Future dependencies (when OCR is implemented):
+# pytesseract>=0.3.10  # OCR for images
+# Pillow>=10.0.0       # Image processing
+# PyPDF2>=3.0.0        # PDF text extraction
+# openpyxl>=3.1.0      # Excel file reading
+# pandas>=2.0.0        # Data analysis for Excel/CSV
